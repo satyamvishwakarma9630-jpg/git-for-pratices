@@ -1,0 +1,94 @@
+3 git init
+   4 ls
+   5 ls -l
+   6 cls
+   7 ls -l
+   8 cls
+   9 rm pyhton.py
+  10 cls
+  11 dir
+  12 dir -a
+  13 cls
+  14 git
+  15 help
+  16 cld
+  17 cld
+  18 cs
+  19 cls
+  20 git init
+  21 git status
+  22  clear
+  23 git add python.py
+  24 git status
+  25 git rm --cached <python.py>
+  26 cla
+  27 cls
+  28 git rm --cached python.py
+  29 git status
+  30 git add python.py
+  31 git status
+  32 git rm -cached python.py
+  33 git status
+  34 git rm --cached python.py
+  35 git status
+  36 cls
+  37 git add.
+  38 git add .
+  39 git status
+  40 git commit -m "hello sab kese hai badiya "
+  41 git status
+  42  cls
+  43  git rm python.py
+  44 ls
+  45 git status
+  46 git restore python.p
+  47 git restore python.py
+  48 git restore python.py
+  49 ls
+  50 cls
+  51 git status
+  52 git restore python.py
+  53 git restore --staged python.py
+  54 git restore python.py
+  55 ls
+  56 cls
+  57  testing.py
+  58 cls
+  59 testing.pu
+  60 testing.p
+  61 testing.py
+  62 cls
+  63 git init
+  64 git stu
+  65 git status
+  66 d
+  67 cls
+  68 git status
+  69 git add testing.py
+  70 ls
+  71 git status
+  72 cls
+  73 git add testing2.py
+  74 git status
+  75 git commit -m "this is the pratice for the git version control system"    
+  76 git status
+  77 ls
+  78 ls -l
+  79 clw
+  80 ckls
+  81 cls
+  82 git statuw
+  83 git status
+  84 ls
+  85 git delete python.py
+  86 git rm python.py
+  87 s
+  88 ls
+  89 cls
+  90 git status
+  91 git restore python.py
+  92 git restore --staged python.py
+  93 git restore python.py
+  94 git status
+  95 las
+  96 ls
